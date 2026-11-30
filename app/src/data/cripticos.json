@@ -1,6 +1,6 @@
 {
   "source": "https://cripticodiario.com",
-  "generatedAt": "2026-11-29T03:37:51.221Z",
+  "generatedAt": "2026-11-30T04:06:11.711Z",
   "count": 53,
   "puzzles": [
     {
@@ -787,19 +787,19 @@
     },
     {
       "date": "2026-11-30",
-      "clue": "Como Noé en los inicios, cargo bestias zancudas donde habitan las ideas.",
-      "solution": "CABEZA",
-      "author": "Fufurazo",
-      "definitionText": "donde habitan las ideas",
-      "indicatorText": "Como Noé en los inicios",
-      "fillerText": "cargo bestias zancudas",
+      "clue": "Más de una vez piteé por el lío entre radios.",
+      "solution": "REPETIR",
+      "author": "Franpa",
+      "definitionText": "Más de una vez",
+      "indicatorText": "lío|entre",
+      "fillerText": "piteé|radios",
       "hints": {
-        "definition": "La definición es \"donde habitan las ideas\".",
-        "indicator": "El indicador es \"Como Noé en los inicios\", es de Selector.",
-        "filler": "El relleno es \"cargo bestias zancudas\". A estas palabras tendremos que aplicar el/los indicador/es."
+        "definition": "La definición es \"Más de una vez\".",
+        "indicator": "Los indicadores son \"lío\" y \"entre\". Uno es de Anagrama y el otro de Contenedor.",
+        "filler": "El relleno es \"piteé\" y \"radios\". Tendremos que buscar un sustituto para uno de ellos."
       },
-      "definition": "Donde está el cerebro.",
-      "wordplay": "\"Como Noé en los inicios\" indica tomar las dos primeras letras de cada palabra del relleno (de a parejas como Noé tomaba a los animales). El relleno es \"CArgo BEstias ZAncudas\". Queda CABEZA, donde habitan las ideas.",
+      "definition": "Volver a hacer, decir o suceder algo que ya ocurrió antes.",
+      "wordplay": "\"Piteé por un lío\" indica hacer Anagrama de \"piteé\", quedando EPETI, que \"entre radios\" (radio se abrevia R), queda REPETIR, hacer algo más de una vez.",
       "tag": null
     },
     {
@@ -872,19 +872,19 @@
     },
     {
       "date": "2026-12-05",
-      "clue": "Más de una vez piteé por el lío entre radios.",
-      "solution": "REPETIR",
-      "author": "Franpa",
-      "definitionText": "Más de una vez",
-      "indicatorText": "lío|entre",
-      "fillerText": "piteé|radios",
+      "clue": "Como Noé en los inicios, cargo bestias zancudas donde habitan las ideas.",
+      "solution": "CABEZA",
+      "author": "Fufurazo",
+      "definitionText": "donde habitan las ideas",
+      "indicatorText": "Como Noé en los inicios",
+      "fillerText": "cargo bestias zancudas",
       "hints": {
-        "definition": "La definición es \"Más de una vez\".",
-        "indicator": "Los indicadores son \"lío\" y \"entre\". Uno es de Anagrama y el otro de Contenedor.",
-        "filler": "El relleno es \"piteé\" y \"radios\". Tendremos que buscar un sustituto para uno de ellos."
+        "definition": "La definición es \"donde habitan las ideas\".",
+        "indicator": "El indicador es \"Como Noé en los inicios\", es de Selector.",
+        "filler": "El relleno es \"cargo bestias zancudas\". A estas palabras tendremos que aplicar el/los indicador/es."
       },
-      "definition": "Volver a hacer, decir o suceder algo que ya ocurrió antes.",
-      "wordplay": "\"Piteé por un lío\" indica hacer Anagrama de \"piteé\", quedando EPETI, que \"entre radios\" (radio se abrevia R), queda REPETIR, hacer algo más de una vez.",
+      "definition": "Donde está el cerebro.",
+      "wordplay": "\"Como Noé en los inicios\" indica tomar las dos primeras letras de cada palabra del relleno (de a parejas como Noé tomaba a los animales). El relleno es \"CArgo BEstias ZAncudas\". Queda CABEZA, donde habitan las ideas.",
       "tag": null
     },
     {
