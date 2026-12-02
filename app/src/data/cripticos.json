@@ -1,7 +1,7 @@
 {
   "source": "https://cripticodiario.com",
-  "generatedAt": "2026-11-30T04:06:11.711Z",
-  "count": 53,
+  "generatedAt": "2026-12-02T18:06:26.757Z",
+  "count": 57,
   "puzzles": [
     {
       "date": "2026-10-15",
@@ -838,6 +838,23 @@
     },
     {
       "date": "2026-12-03",
+      "clue": "Sin un peso, Gonzalo lidera revueltas intentando alcanzar la fama.",
+      "solution": "GLORIA",
+      "author": "AleX",
+      "definitionText": "la fama",
+      "indicatorText": "Sin un peso|lidera",
+      "fillerText": "Gonzalo|revueltas intentando alcanzar",
+      "hints": {
+        "definition": "La definición es \"la fama\".",
+        "indicator": "Los indicadores son \"Sin un peso\" y \"lidera\". Uno es de Sustracción y el otro de Selector.",
+        "filler": "El relleno es \"Gonzalo\" y \"revueltas intentando alcanzar\". A estas palabras tendremos que aplicar el/los indicador/es."
+      },
+      "definition": "Fama, honor y esplendor extraordinarios.",
+      "wordplay": "\"Sin un peso, Gonzalo\" indica quitar ONZA (unidad de medida de peso) de GONZALO, quedando GLO. \"lidera\" indica tomar las iniciales de \"Revueltas Intentando Alcanzar\", osea RIA. GLO + RIA = GLORIA, la fama.",
+      "tag": null
+    },
+    {
+      "date": "2026-12-04",
       "clue": "¡Caos rotando!",
       "solution": "TORNADO",
       "author": "Papi Umami",
@@ -854,7 +871,7 @@
       "tag": null
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "clue": "Con la segunda nota musical cesa el postre.",
       "solution": "CEREZA",
       "author": "Franpa",
@@ -871,7 +888,7 @@
       "tag": null
     },
     {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "clue": "Como Noé en los inicios, cargo bestias zancudas donde habitan las ideas.",
       "solution": "CABEZA",
       "author": "Fufurazo",
@@ -888,7 +905,7 @@
       "tag": null
     },
     {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "clue": "Líquido plata, oro se vuelve.",
       "solution": "AGUA",
       "author": "Papi Umami",
@@ -902,6 +919,57 @@
       },
       "definition": "Líquido transparente, incoloro, inodoro e insípido.",
       "wordplay": "El símbolo químico de la plata es AG, y el del oro es AU, que si \"se vuelve\" (Reverso) queda UA. AG + UA = AGUA, un líquido.",
+      "tag": null
+    },
+    {
+      "date": "2026-12-08",
+      "clue": "Azufre quebrado con potencia.",
+      "solution": "FUERZA",
+      "author": "AleX",
+      "definitionText": "potencia",
+      "indicatorText": "quebrado",
+      "fillerText": "Azufre",
+      "hints": {
+        "definition": "La definición es \"potencia\".",
+        "indicator": "El indicador es \"quebrado\", es de Anagrama.",
+        "filler": "El relleno es \"Azufre\", a esta palabra (o sustituto) tendremos que aplicar el/los indicador/es."
+      },
+      "definition": "Potencia es la capacidad de generar fuerza en el menor tiempo posible.",
+      "wordplay": "\"Azufre quebrado\" indica hacer un Anagrama de AZUFRE, quedando FUERZA, o potencia.",
+      "tag": null
+    },
+    {
+      "date": "2026-12-09",
+      "clue": "El segundo adelanta una posición. Objetivo: aquel ídolo, el azul suave.",
+      "solution": "CREMA",
+      "author": "Franpa",
+      "definitionText": "suave",
+      "indicatorText": "El segundo adelanta una posición.",
+      "fillerText": "Objetivo: aquel ídolo, el azul",
+      "hints": {
+        "definition": "La definición es \"suave\".",
+        "indicator": "El indicador es \"El segundo adelanta una posición\". Es un Selector diferente, indica seleccionar ciertas letras de algún relleno y modificarlas de alguna forma.",
+        "filler": "El relleno es \"Objetivo: aquel ídolo, el azul\". A estas palabras tendremos que aplicar el indicador."
+      },
+      "definition": "Tiene una textura lisa, blanda y uniforme que no raspa ni tiene grumos.",
+      "wordplay": "\"El segundo adelanta una posición\" indica tomar la segunda letra de cada palabra del relleno \"oBjetivo: aQuel íDolo, eL aZul\" (BQDLZ) y adelantarlas una posición en el abecedario, quedando CREMA, que es suave.",
+      "tag": null
+    },
+    {
+      "date": "2026-12-10",
+      "clue": "«¿Inglés, verdad?» «No», rugió.",
+      "solution": "TRUENO",
+      "author": "Franpa",
+      "definitionText": "rugió",
+      "indicatorText": "Inglés",
+      "fillerText": "verdad|No",
+      "hints": {
+        "definition": "La definición es \"rugió\".",
+        "indicator": "El indicador es \"Inglés\", es de Traducción.",
+        "filler": "El relleno es \"verdad\" y \"No\". A estas palabras habrá que aplicar el/los indicador/es."
+      },
+      "definition": "Fuerte estruendo que hace rugir al cielo tras un rayo.",
+      "wordplay": "\"Inglés, verdad\" indica traducir \"verdad\" al inglés, que es TRUE. \"NO\" queda como está. TRUE + NO = TRUENO, que rugió.",
       "tag": null
     }
   ]
