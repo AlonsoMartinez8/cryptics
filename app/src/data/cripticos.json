@@ -1,7 +1,7 @@
 {
   "source": "https://cripticodiario.com",
-  "generatedAt": "2026-12-02T18:06:26.757Z",
-  "count": 57,
+  "generatedAt": "2026-12-06T03:47:13.835Z",
+  "count": 59,
   "puzzles": [
     {
       "date": "2026-10-15",
@@ -889,6 +889,40 @@
     },
     {
       "date": "2026-12-06",
+      "clue": "Desaten a esta líder, la injusticia busca eternizarse, resistir es nuestra lucha activa.",
+      "solution": "LIBERENLA",
+      "author": "Chapusong",
+      "definitionText": "Desaten a esta",
+      "indicatorText": "líder",
+      "fillerText": "la injusticia busca eternizarse, resistir es nuestra lucha activa",
+      "hints": {
+        "definition": "La definición es \"Desaten a esta\".",
+        "indicator": "El indicador es \"líder\", es de Selector.",
+        "filler": "El relleno es \"la injusticia busca eternizarse, resistir es nuestra lucha activa\"."
+      },
+      "definition": "Guiño a la situación de la expresidente Cristina Fernández de Kirchner en Argentina.",
+      "wordplay": "\"Líder\" indica tomar las iniciales del relleno \"La Injusticia Busca Eternizarse, Resistir Es Nuestra Lucha Activa\", quedando LIBERENLA, desaten a esta.",
+      "tag": "EDICIÓN KUKA"
+    },
+    {
+      "date": "2026-12-07",
+      "clue": "El final de su anterior pareja fue el tramo que cambió su corazón por un escudo.",
+      "solution": "EXTREMO",
+      "author": "Franpa",
+      "definitionText": "El final",
+      "indicatorText": "que cambió su corazón por|un",
+      "fillerText": "anterior pareja|tramo|escudo",
+      "hints": {
+        "definition": "La definición es \"El final\".",
+        "indicator": "Los indicadores son \"que cambió su corazón por\" y \"un\". Uno indica reemplazar alguna parte de algún relleno por otra, y el otro es de Selector.",
+        "filler": "El relleno es \"anterior pareja\", \"tramo\" y \"escudo\". Tendremos que buscar un sustituto para una de ellas, y aplicar el/los indicador/es."
+      },
+      "definition": "El principio o el fin de algo, como la punta de una cuerda o el borde de una mesa.",
+      "wordplay": "\"Anterior pareja\" es EX. \"tramo que cambió su corazón por un escudo\" indica cambiar el corazón de \"trAmo\" por un \"Escudo\", quedando TREMO. EX + TREMO = EXTREMO, el final.",
+      "tag": null
+    },
+    {
+      "date": "2026-12-08",
       "clue": "Como Noé en los inicios, cargo bestias zancudas donde habitan las ideas.",
       "solution": "CABEZA",
       "author": "Fufurazo",
@@ -905,24 +939,24 @@
       "tag": null
     },
     {
-      "date": "2026-12-07",
-      "clue": "Líquido plata, oro se vuelve.",
-      "solution": "AGUA",
-      "author": "Papi Umami",
-      "definitionText": "Líquido",
-      "indicatorText": "se vuelve",
-      "fillerText": "plata|oro",
+      "date": "2026-12-09",
+      "clue": "«¿Inglés, verdad?» «No», rugió.",
+      "solution": "TRUENO",
+      "author": "Franpa",
+      "definitionText": "rugió",
+      "indicatorText": "Inglés",
+      "fillerText": "verdad|No",
       "hints": {
-        "definition": "La definición es \"Líquido\".",
-        "indicator": "El indicador es \"se vuelve\", es de Reverso.",
-        "filler": "El relleno es \"plata\" y \"oro\". Tendremos que buscar sustitutos..."
+        "definition": "La definición es \"rugió\".",
+        "indicator": "El indicador es \"Inglés\", es de Traducción.",
+        "filler": "El relleno es \"verdad\" y \"No\". A estas palabras habrá que aplicar el/los indicador/es."
       },
-      "definition": "Líquido transparente, incoloro, inodoro e insípido.",
-      "wordplay": "El símbolo químico de la plata es AG, y el del oro es AU, que si \"se vuelve\" (Reverso) queda UA. AG + UA = AGUA, un líquido.",
+      "definition": "Fuerte estruendo que hace rugir al cielo tras un rayo.",
+      "wordplay": "\"Inglés, verdad\" indica traducir \"verdad\" al inglés, que es TRUE. \"NO\" queda como está. TRUE + NO = TRUENO, que rugió.",
       "tag": null
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-10",
       "clue": "Azufre quebrado con potencia.",
       "solution": "FUERZA",
       "author": "AleX",
@@ -939,7 +973,7 @@
       "tag": null
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "clue": "El segundo adelanta una posición. Objetivo: aquel ídolo, el azul suave.",
       "solution": "CREMA",
       "author": "Franpa",
@@ -956,20 +990,20 @@
       "tag": null
     },
     {
-      "date": "2026-12-10",
-      "clue": "«¿Inglés, verdad?» «No», rugió.",
-      "solution": "TRUENO",
-      "author": "Franpa",
-      "definitionText": "rugió",
-      "indicatorText": "Inglés",
-      "fillerText": "verdad|No",
+      "date": "2026-12-12",
+      "clue": "Líquido plata, oro se vuelve.",
+      "solution": "AGUA",
+      "author": "Papi Umami",
+      "definitionText": "Líquido",
+      "indicatorText": "se vuelve",
+      "fillerText": "plata|oro",
       "hints": {
-        "definition": "La definición es \"rugió\".",
-        "indicator": "El indicador es \"Inglés\", es de Traducción.",
-        "filler": "El relleno es \"verdad\" y \"No\". A estas palabras habrá que aplicar el/los indicador/es."
+        "definition": "La definición es \"Líquido\".",
+        "indicator": "El indicador es \"se vuelve\", es de Reverso.",
+        "filler": "El relleno es \"plata\" y \"oro\". Tendremos que buscar sustitutos..."
       },
-      "definition": "Fuerte estruendo que hace rugir al cielo tras un rayo.",
-      "wordplay": "\"Inglés, verdad\" indica traducir \"verdad\" al inglés, que es TRUE. \"NO\" queda como está. TRUE + NO = TRUENO, que rugió.",
+      "definition": "Líquido transparente, incoloro, inodoro e insípido.",
+      "wordplay": "El símbolo químico de la plata es AG, y el del oro es AU, que si \"se vuelve\" (Reverso) queda UA. AG + UA = AGUA, un líquido.",
       "tag": null
     }
   ]
