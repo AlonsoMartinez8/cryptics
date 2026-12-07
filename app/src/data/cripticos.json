@@ -1,7 +1,7 @@
 {
   "source": "https://cripticodiario.com",
-  "generatedAt": "2026-12-06T03:47:13.835Z",
-  "count": 59,
+  "generatedAt": "2026-12-07T04:09:41.106Z",
+  "count": 62,
   "puzzles": [
     {
       "date": "2026-10-15",
@@ -923,19 +923,19 @@
     },
     {
       "date": "2026-12-08",
-      "clue": "Como Noé en los inicios, cargo bestias zancudas donde habitan las ideas.",
-      "solution": "CABEZA",
-      "author": "Fufurazo",
-      "definitionText": "donde habitan las ideas",
-      "indicatorText": "Como Noé en los inicios",
-      "fillerText": "cargo bestias zancudas",
+      "clue": "¡Oye Siri! Mete primero Guns and Roses y luego canto yo, que necesito dejarlo.",
+      "solution": "CIGARRILLO",
+      "author": "AleX",
+      "definitionText": "que necesito dejarlo",
+      "indicatorText": "Oye|Mete|primero|y luego|canto",
+      "fillerText": "Siri|Guns and Roses|yo",
       "hints": {
-        "definition": "La definición es \"donde habitan las ideas\".",
-        "indicator": "El indicador es \"Como Noé en los inicios\", es de Selector.",
-        "filler": "El relleno es \"cargo bestias zancudas\". A estas palabras tendremos que aplicar el/los indicador/es."
+        "definition": "La definición es \"que necesito dejarlo\".",
+        "indicator": "Los indicadores son \"Oye\", \"Mete\", \"primero\", \"y luego\" y \"canto\". Dos son de Homófono, uno es de Contenedor, uno de Selector, y el otro simplemente indica que algo va después de otra cosa.",
+        "filler": "El relleno es \"Siri\", \"Guns and Roses\" y \"yo\". A estas palabras tendremos que aplicar el/los indicador/es."
       },
-      "definition": "Donde está el cerebro.",
-      "wordplay": "\"Como Noé en los inicios\" indica tomar las dos primeras letras de cada palabra del relleno (de a parejas como Noé tomaba a los animales). El relleno es \"CArgo BEstias ZAncudas\". Queda CABEZA, donde habitan las ideas.",
+      "definition": "Genera dependencia física y psicológica a la nicotina.",
+      "wordplay": "\"Oye Siri\" indica Homófono de \"Siri\", CIRI. \"Lo primero de Guns and Roses\" son las iniciales, GAR. \"Mete\" indica que CIRI contiene GAR, quedando CIGARRI. \"Y luego canto yo\" indica Homófono de \"yo\", LLO. CIGARRI + LLO = CIGARRILLO, que necesito dejarlo.",
       "tag": null
     },
     {
@@ -957,19 +957,19 @@
     },
     {
       "date": "2026-12-10",
-      "clue": "Azufre quebrado con potencia.",
-      "solution": "FUERZA",
-      "author": "AleX",
-      "definitionText": "potencia",
-      "indicatorText": "quebrado",
-      "fillerText": "Azufre",
+      "clue": "¡Los primeros de los primeros innovadores o nacientes en rubros o sectores!",
+      "solution": "PIONEROS",
+      "author": "Argiope",
+      "definitionText": "Los primeros de los primeros innovadores o nacientes en rubros o sectores",
+      "indicatorText": "Los primeros#1",
+      "fillerText": "primeros innovadores o nacientes en rubros o sectores",
       "hints": {
-        "definition": "La definición es \"potencia\".",
-        "indicator": "El indicador es \"quebrado\", es de Anagrama.",
-        "filler": "El relleno es \"Azufre\", a esta palabra (o sustituto) tendremos que aplicar el/los indicador/es."
+        "definition": "Este es un críptico especial: un &lit. La frase completa es la definición y también el juego de palabras.",
+        "indicator": "Los indicadores son \"¡!\" y \"Los primeros\". Uno indica que el críptico es un &lit, y el otro es de Selector.",
+        "filler": "El relleno es \"primeros innovadores o nacientes en rubros o sectores\". A estas palabras tendremos que aplicar el/los indicador/es."
       },
-      "definition": "Potencia es la capacidad de generar fuerza en el menor tiempo posible.",
-      "wordplay": "\"Azufre quebrado\" indica hacer un Anagrama de AZUFRE, quedando FUERZA, o potencia.",
+      "definition": "Que inician la exploración de nuevas tierras o que dan los primeros pasos en una actividad.",
+      "wordplay": "Los signos de admiración indican que se trata de un &lit, un tipo especial de crípticos en los que la superficie completa es la definición y a la vez el juego de palabras. \"Los primeros\" indica tomar las iniciales del relleno \"Primeros Innovadores O Nacientes En Rubros O Sectores\", quedando PIONEROS.",
       "tag": null
     },
     {
@@ -991,6 +991,57 @@
     },
     {
       "date": "2026-12-12",
+      "clue": "El amo pierde quinientos pesos en su lugar al dormir.",
+      "solution": "SUEÑO",
+      "author": "xDeviant",
+      "definitionText": "al dormir",
+      "indicatorText": "pierde|en su lugar",
+      "fillerText": "amo|quinientos|pesos",
+      "hints": {
+        "definition": "La definición es \"al dormir\".",
+        "indicator": "Los indicadores son \"pierde\" y \"en su lugar\". Uno es de Sustracción y el otro indica poner algo en el lugar donde estaba lo que quitamos.",
+        "filler": "El relleno es \"amo\", \"quinientos\" y \"pesos\". Tendremos que buscar sustitutos para todos ellos, y aplicar el/los indicador/es."
+      },
+      "definition": "Experiencias mentales, sensoriales o emocionales que ocurren mientras se duerme.",
+      "wordplay": "El \"amo\" es el DUEÑO. \"Pierde quinientos\" indica quitar la D (quinientos en romanos). Y \"en su lugar\" poner \"pesos\", que su símbolo ($) es una S. Queda SUEÑO, al dormir.",
+      "tag": null
+    },
+    {
+      "date": "2026-12-13",
+      "clue": "Como Noé en los inicios, cargo bestias zancudas donde habitan las ideas.",
+      "solution": "CABEZA",
+      "author": "Fufurazo",
+      "definitionText": "donde habitan las ideas",
+      "indicatorText": "Como Noé en los inicios",
+      "fillerText": "cargo bestias zancudas",
+      "hints": {
+        "definition": "La definición es \"donde habitan las ideas\".",
+        "indicator": "El indicador es \"Como Noé en los inicios\", es de Selector.",
+        "filler": "El relleno es \"cargo bestias zancudas\". A estas palabras tendremos que aplicar el/los indicador/es."
+      },
+      "definition": "Donde está el cerebro.",
+      "wordplay": "\"Como Noé en los inicios\" indica tomar las dos primeras letras de cada palabra del relleno (de a parejas como Noé tomaba a los animales). El relleno es \"CArgo BEstias ZAncudas\". Queda CABEZA, donde habitan las ideas.",
+      "tag": null
+    },
+    {
+      "date": "2026-12-14",
+      "clue": "Azufre quebrado con potencia.",
+      "solution": "FUERZA",
+      "author": "AleX",
+      "definitionText": "potencia",
+      "indicatorText": "quebrado",
+      "fillerText": "Azufre",
+      "hints": {
+        "definition": "La definición es \"potencia\".",
+        "indicator": "El indicador es \"quebrado\", es de Anagrama.",
+        "filler": "El relleno es \"Azufre\", a esta palabra (o sustituto) tendremos que aplicar el/los indicador/es."
+      },
+      "definition": "Potencia es la capacidad de generar fuerza en el menor tiempo posible.",
+      "wordplay": "\"Azufre quebrado\" indica hacer un Anagrama de AZUFRE, quedando FUERZA, o potencia.",
+      "tag": null
+    },
+    {
+      "date": "2026-12-15",
       "clue": "Líquido plata, oro se vuelve.",
       "solution": "AGUA",
       "author": "Papi Umami",
