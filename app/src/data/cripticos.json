@@ -1,7 +1,7 @@
 {
   "source": "https://cripticodiario.com",
-  "generatedAt": "2026-12-07T04:09:41.106Z",
-  "count": 62,
+  "generatedAt": "2026-12-11T11:59:02.684Z",
+  "count": 63,
   "puzzles": [
     {
       "date": "2026-10-15",
@@ -1008,6 +1008,23 @@
     },
     {
       "date": "2026-12-13",
+      "clue": "El pelado estaba alterado, opinaba con el corazón agrietado.",
+      "solution": "VOLCAN",
+      "author": "Franpa",
+      "definitionText": "agrietado",
+      "indicatorText": "estaba alterado|el corazón",
+      "fillerText": "pelado|opinaba",
+      "hints": {
+        "definition": "La definición es \"agrietado\".",
+        "indicator": "Los indicadores son \"estaba alterado\" y \"el corazón\". Uno es de Anagrama y el otro de Selector.",
+        "filler": "El relleno es \"pelado\" y \"opinaba\". Habrá que buscar un sustituto para uno de ellos y aplicar el/los indicador/es."
+      },
+      "definition": "Relieve terrestre agrietado por donde emergen magma, cenizas y gases desde el interior de la Tierra.",
+      "wordplay": "El \"pelado\" se sustituye por CALVO, que como \"estaba alterado\" (Anagrama), queda VOLCA. \"Opinaba con el corazón\" indica tomar la letra central de \"opiNaba\", la N. VOLCA + N = VOLCAN, agrietado.",
+      "tag": null
+    },
+    {
+      "date": "2026-12-14",
       "clue": "Como Noé en los inicios, cargo bestias zancudas donde habitan las ideas.",
       "solution": "CABEZA",
       "author": "Fufurazo",
@@ -1024,37 +1041,37 @@
       "tag": null
     },
     {
-      "date": "2026-12-14",
-      "clue": "Azufre quebrado con potencia.",
-      "solution": "FUERZA",
-      "author": "AleX",
-      "definitionText": "potencia",
-      "indicatorText": "quebrado",
-      "fillerText": "Azufre",
+      "date": "2026-12-15",
+      "clue": "De por vida en una estatua. Murió. Es la persona que salió del personaje.",
+      "solution": "TATUAJE",
+      "author": "Franpa",
+      "definitionText": "De por vida",
+      "indicatorText": "Murió|que salió del",
+      "fillerText": "estatua|es|persona|personaje",
       "hints": {
-        "definition": "La definición es \"potencia\".",
-        "indicator": "El indicador es \"quebrado\", es de Anagrama.",
-        "filler": "El relleno es \"Azufre\", a esta palabra (o sustituto) tendremos que aplicar el/los indicador/es."
+        "definition": "La definición es \"De por vida\".",
+        "indicator": "Los indicadores son \"Murió\" y \"que salió del\". Ambos son de Sustracción, pero para diferentes rellenos.",
+        "filler": "El relleno es \"estatua\", \"es\", \"persona\" y \"personaje\". A estas palabras tendremos que aplicar el/los indicador/es."
       },
-      "definition": "Potencia es la capacidad de generar fuerza en el menor tiempo posible.",
-      "wordplay": "\"Azufre quebrado\" indica hacer un Anagrama de AZUFRE, quedando FUERZA, o potencia.",
+      "definition": "Dibujo o marca permanente en la piel hecho con tinta que queda de por vida.",
+      "wordplay": "\"Estatua. Murió. Es\" indica que ES \"murió\" en ESTATUA, quedando TATUA. \"Persona que salió del personaje\" indica sustraer PERSONA de PERSONAJE, quedando JE. TATUA + JE = TATUAJE, de por vida.",
       "tag": null
     },
     {
-      "date": "2026-12-15",
-      "clue": "Líquido plata, oro se vuelve.",
-      "solution": "AGUA",
-      "author": "Papi Umami",
-      "definitionText": "Líquido",
-      "indicatorText": "se vuelve",
-      "fillerText": "plata|oro",
+      "date": "2026-12-16",
+      "clue": "Separa el correo devuelto y ensobrado en una labor rápida.",
+      "solution": "ARROBA",
+      "author": "AleX",
+      "definitionText": "Separa el correo",
+      "indicatorText": "devuelto|ensobrado en",
+      "fillerText": "labor rápida",
       "hints": {
-        "definition": "La definición es \"Líquido\".",
-        "indicator": "El indicador es \"se vuelve\", es de Reverso.",
-        "filler": "El relleno es \"plata\" y \"oro\". Tendremos que buscar sustitutos..."
+        "definition": "La definición es \"Separa el correo\".",
+        "indicator": "Los indicadores son \"devuelve\" y \"ensobrado\". Uno es de Reverso y el otro de Palabra Escondida.",
+        "filler": "El relleno es \"labor rápida\". A estas palabras tendremos que aplicar el/los indicadores."
       },
-      "definition": "Líquido transparente, incoloro, inodoro e insípido.",
-      "wordplay": "El símbolo químico de la plata es AG, y el del oro es AU, que si \"se vuelve\" (Reverso) queda UA. AG + UA = AGUA, un líquido.",
+      "definition": "Símbolo tipográfico usado para separar el usuario del dominio en correos electrónicos.",
+      "wordplay": "\"Devuelto\" es indicador de Reverso y \"ensobrado en\" de Palabra Escondida. Si leemos el relleno \"labor rápida\" al revés queda \"adipÁR ROBAl\", donde se esconde ARROBA, que separa el correo.",
       "tag": null
     }
   ]
