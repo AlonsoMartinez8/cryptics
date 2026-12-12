@@ -1,7 +1,7 @@
 {
   "source": "https://cripticodiario.com",
-  "generatedAt": "2026-12-11T11:59:02.684Z",
-  "count": 63,
+  "generatedAt": "2026-12-12T12:16:35.952Z",
+  "count": 65,
   "puzzles": [
     {
       "date": "2026-10-15",
@@ -991,36 +991,36 @@
     },
     {
       "date": "2026-12-12",
-      "clue": "El amo pierde quinientos pesos en su lugar al dormir.",
-      "solution": "SUEÑO",
-      "author": "xDeviant",
-      "definitionText": "al dormir",
-      "indicatorText": "pierde|en su lugar",
-      "fillerText": "amo|quinientos|pesos",
+      "clue": "Hay que arreglarlo chama, ahora, no hay tiempo para descansar.",
+      "solution": "HAMACA",
+      "author": "Ale_críptico",
+      "definitionText": "para descansar",
+      "indicatorText": "Hay que arreglarlo|no hay tiempo",
+      "fillerText": "chama|ahora",
       "hints": {
-        "definition": "La definición es \"al dormir\".",
-        "indicator": "Los indicadores son \"pierde\" y \"en su lugar\". Uno es de Sustracción y el otro indica poner algo en el lugar donde estaba lo que quitamos.",
-        "filler": "El relleno es \"amo\", \"quinientos\" y \"pesos\". Tendremos que buscar sustitutos para todos ellos, y aplicar el/los indicador/es."
+        "definition": "La definición es \"para descansar\".",
+        "indicator": "Los indicadores son \"Hay que arreglarlo\" y \"no hay tiempo\". Uno es de Anagrama y el otro de Sustracción.",
+        "filler": "El relleno es \"chama\" y \"ahora\". A estas palabras habrá que aplicar el/los indicador/es."
       },
-      "definition": "Experiencias mentales, sensoriales o emocionales que ocurren mientras se duerme.",
-      "wordplay": "El \"amo\" es el DUEÑO. \"Pierde quinientos\" indica quitar la D (quinientos en romanos). Y \"en su lugar\" poner \"pesos\", que su símbolo ($) es una S. Queda SUEÑO, al dormir.",
+      "definition": "Red, tela o lona suspendida por sus extremos a dos puntos fijos que se usa para descansar.",
+      "wordplay": "\"Hay que arreglarlo chama\" indica hacer anagrama de \"chama\", quedando HAMAC. \"Ahora, no hay tiempo\" indica quitar \"hora\" de \"ahora\", quedando A. HAMAC + A = HAMACA, para descansar.",
       "tag": null
     },
     {
       "date": "2026-12-13",
-      "clue": "El pelado estaba alterado, opinaba con el corazón agrietado.",
+      "clue": "El pelado estaba destrozado, tenía el corazón con una grieta.",
       "solution": "VOLCAN",
       "author": "Franpa",
-      "definitionText": "agrietado",
-      "indicatorText": "estaba alterado|el corazón",
-      "fillerText": "pelado|opinaba",
+      "definitionText": "una grieta",
+      "indicatorText": "estaba destrozado|el corazón",
+      "fillerText": "pelado|tenía",
       "hints": {
-        "definition": "La definición es \"agrietado\".",
-        "indicator": "Los indicadores son \"estaba alterado\" y \"el corazón\". Uno es de Anagrama y el otro de Selector.",
-        "filler": "El relleno es \"pelado\" y \"opinaba\". Habrá que buscar un sustituto para uno de ellos y aplicar el/los indicador/es."
+        "definition": "La definición es \"una grieta\".",
+        "indicator": "Los indicadores son \"estaba destrozado\" y \"el corazón\". Uno es de Anagrama y el otro de Selector.",
+        "filler": "El relleno es \"pelado\" y \"tenía\". Habrá que buscar un sustituto para uno de ellos y aplicar el/los indicador/es."
       },
-      "definition": "Relieve terrestre agrietado por donde emergen magma, cenizas y gases desde el interior de la Tierra.",
-      "wordplay": "El \"pelado\" se sustituye por CALVO, que como \"estaba alterado\" (Anagrama), queda VOLCA. \"Opinaba con el corazón\" indica tomar la letra central de \"opiNaba\", la N. VOLCA + N = VOLCAN, agrietado.",
+      "definition": "Abertura o grieta en la corteza de un planeta por donde salen magma, gases y cenizas.",
+      "wordplay": "El \"pelado\" se sustituye por CALVO, que como \"estaba destrozado\" (Anagrama), queda VOLCA. \"Tenía el corazón\" indica tomar la letra central de \"teNía\", la N. VOLCA + N = VOLCAN, una grieta.",
       "tag": null
     },
     {
@@ -1072,6 +1072,40 @@
       },
       "definition": "Símbolo tipográfico usado para separar el usuario del dominio en correos electrónicos.",
       "wordplay": "\"Devuelto\" es indicador de Reverso y \"ensobrado en\" de Palabra Escondida. Si leemos el relleno \"labor rápida\" al revés queda \"adipÁR ROBAl\", donde se esconde ARROBA, que separa el correo.",
+      "tag": null
+    },
+    {
+      "date": "2026-12-17",
+      "clue": "¿¡Di_e la v__dad en t_do!?",
+      "solution": "SINCERO",
+      "author": "Franpa",
+      "definitionText": "Di_e la v__dad en t_do",
+      "indicatorText": "¿¡|!?",
+      "fillerText": " ",
+      "hints": {
+        "definition": "Este es un críptico especial en el que la definición es toda la superficie.",
+        "indicator": "El indicador son los signos \"¿¡ !?\". Indican que el críptico es un rebus. Significa que la definición es toda la pista, y se resuelve viendo cómo está escrita la superficie.",
+        "filler": "Este críptico es un rebus. Se resuelve mirando cómo está escrita la superficie."
+      },
+      "definition": "Actuar, hablar o sentir de forma auténtica, honesta y sin fingimientos",
+      "wordplay": "Las letras que le faltan a la frase forman CERO. Entonces la frase está escrita SIN CERO. Si juntamos las palabras queda SINCERO, que dice la verdad en todo.",
+      "tag": null
+    },
+    {
+      "date": "2026-12-18",
+      "clue": "El amo pierde quinientos pesos en su lugar al dormir.",
+      "solution": "SUEÑO",
+      "author": "xDeviant",
+      "definitionText": "al dormir",
+      "indicatorText": "pierde|en su lugar",
+      "fillerText": "amo|quinientos|pesos",
+      "hints": {
+        "definition": "La definición es \"al dormir\".",
+        "indicator": "Los indicadores son \"pierde\" y \"en su lugar\". Uno es de Sustracción y el otro indica poner algo en el lugar donde estaba lo que quitamos.",
+        "filler": "El relleno es \"amo\", \"quinientos\" y \"pesos\". Tendremos que buscar sustitutos para todos ellos, y aplicar el/los indicador/es."
+      },
+      "definition": "Experiencias mentales, sensoriales o emocionales que ocurren mientras se duerme.",
+      "wordplay": "El \"amo\" es el DUEÑO. \"Pierde quinientos\" indica quitar la D (quinientos en romanos). Y \"en su lugar\" poner \"pesos\", que su símbolo ($) es una S. Queda SUEÑO, al dormir.",
       "tag": null
     }
   ]
