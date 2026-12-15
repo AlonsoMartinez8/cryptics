@@ -1,7 +1,7 @@
 {
   "source": "https://cripticodiario.com",
-  "generatedAt": "2026-12-12T12:16:35.952Z",
-  "count": 65,
+  "generatedAt": "2026-12-15T16:38:36.183Z",
+  "count": 67,
   "puzzles": [
     {
       "date": "2026-10-15",
@@ -1025,36 +1025,36 @@
     },
     {
       "date": "2026-12-14",
-      "clue": "Como Noé en los inicios, cargo bestias zancudas donde habitan las ideas.",
-      "solution": "CABEZA",
-      "author": "Fufurazo",
-      "definitionText": "donde habitan las ideas",
-      "indicatorText": "Como Noé en los inicios",
-      "fillerText": "cargo bestias zancudas",
+      "clue": "¿¡Di_e la v__dad en t_do!?",
+      "solution": "SINCERO",
+      "author": "Franpa",
+      "definitionText": "Di_e la v__dad en t_do",
+      "indicatorText": "¿¡|!?",
+      "fillerText": " ",
       "hints": {
-        "definition": "La definición es \"donde habitan las ideas\".",
-        "indicator": "El indicador es \"Como Noé en los inicios\", es de Selector.",
-        "filler": "El relleno es \"cargo bestias zancudas\". A estas palabras tendremos que aplicar el/los indicador/es."
+        "definition": "Este es un críptico especial en el que la definición es toda la superficie.",
+        "indicator": "El indicador son los signos \"¿¡ !?\". Indican que el críptico es un rebus. Significa que la definición es toda la pista, y se resuelve viendo cómo está escrita la superficie.",
+        "filler": "Este críptico es un rebus. Se resuelve mirando cómo está escrita la superficie."
       },
-      "definition": "Donde está el cerebro.",
-      "wordplay": "\"Como Noé en los inicios\" indica tomar las dos primeras letras de cada palabra del relleno (de a parejas como Noé tomaba a los animales). El relleno es \"CArgo BEstias ZAncudas\". Queda CABEZA, donde habitan las ideas.",
+      "definition": "Actuar, hablar o sentir de forma auténtica, honesta y sin fingimientos",
+      "wordplay": "Las letras que le faltan a la frase forman CERO. Entonces la frase está escrita SIN CERO. Si juntamos las palabras queda SINCERO, que dice la verdad en todo.",
       "tag": null
     },
     {
       "date": "2026-12-15",
-      "clue": "De por vida en una estatua. Murió. Es la persona que salió del personaje.",
-      "solution": "TATUAJE",
-      "author": "Franpa",
-      "definitionText": "De por vida",
-      "indicatorText": "Murió|que salió del",
-      "fillerText": "estatua|es|persona|personaje",
+      "clue": "¡Un segundo! Yo alego teniendo en medio a un interno sin encerrar.",
+      "solution": "ALTER EGO",
+      "author": "Argiope",
+      "definitionText": "¡Un segundo! Yo",
+      "indicatorText": "teniendo en medio|sin encerrar",
+      "fillerText": "alego|interno",
       "hints": {
-        "definition": "La definición es \"De por vida\".",
-        "indicator": "Los indicadores son \"Murió\" y \"que salió del\". Ambos son de Sustracción, pero para diferentes rellenos.",
-        "filler": "El relleno es \"estatua\", \"es\", \"persona\" y \"personaje\". A estas palabras tendremos que aplicar el/los indicador/es."
+        "definition": "La definición es \"¡Un segundo! Yo\".",
+        "indicator": "Los indicadores son \"teniendo en medio\" y \"sin encerrar\". Uno es de Contenedor y el otro de Sustracción.",
+        "filler": "El relleno es \"alego\" e \"interno\". A estas palabras tendremos que aplicar el/los indicador/es."
       },
-      "definition": "Dibujo o marca permanente en la piel hecho con tinta que queda de por vida.",
-      "wordplay": "\"Estatua. Murió. Es\" indica que ES \"murió\" en ESTATUA, quedando TATUA. \"Persona que salió del personaje\" indica sustraer PERSONA de PERSONAJE, quedando JE. TATUA + JE = TATUAJE, de por vida.",
+      "definition": "Una segunda identidad, un \"segundo yo\".",
+      "wordplay": "\"interno sin encerrar\" indica quitar lo que encierra INterNO, quedando TER. \"Alego teniendo en medio\" indica que ALEGO tiene TER en el medio, quedando ALTER EGO, un segundo yo.",
       "tag": null
     },
     {
@@ -1076,19 +1076,19 @@
     },
     {
       "date": "2026-12-17",
-      "clue": "¿¡Di_e la v__dad en t_do!?",
-      "solution": "SINCERO",
-      "author": "Franpa",
-      "definitionText": "Di_e la v__dad en t_do",
-      "indicatorText": "¿¡|!?",
-      "fillerText": " ",
+      "clue": "Como Noé en los inicios, cargo bestias zancudas donde habitan las ideas.",
+      "solution": "CABEZA",
+      "author": "Fufurazo",
+      "definitionText": "donde habitan las ideas",
+      "indicatorText": "Como Noé en los inicios",
+      "fillerText": "cargo bestias zancudas",
       "hints": {
-        "definition": "Este es un críptico especial en el que la definición es toda la superficie.",
-        "indicator": "El indicador son los signos \"¿¡ !?\". Indican que el críptico es un rebus. Significa que la definición es toda la pista, y se resuelve viendo cómo está escrita la superficie.",
-        "filler": "Este críptico es un rebus. Se resuelve mirando cómo está escrita la superficie."
+        "definition": "La definición es \"donde habitan las ideas\".",
+        "indicator": "El indicador es \"Como Noé en los inicios\", es de Selector.",
+        "filler": "El relleno es \"cargo bestias zancudas\". A estas palabras tendremos que aplicar el/los indicador/es."
       },
-      "definition": "Actuar, hablar o sentir de forma auténtica, honesta y sin fingimientos",
-      "wordplay": "Las letras que le faltan a la frase forman CERO. Entonces la frase está escrita SIN CERO. Si juntamos las palabras queda SINCERO, que dice la verdad en todo.",
+      "definition": "Donde está el cerebro.",
+      "wordplay": "\"Como Noé en los inicios\" indica tomar las dos primeras letras de cada palabra del relleno (de a parejas como Noé tomaba a los animales). El relleno es \"CArgo BEstias ZAncudas\". Queda CABEZA, donde habitan las ideas.",
       "tag": null
     },
     {
@@ -1106,6 +1106,40 @@
       },
       "definition": "Experiencias mentales, sensoriales o emocionales que ocurren mientras se duerme.",
       "wordplay": "El \"amo\" es el DUEÑO. \"Pierde quinientos\" indica quitar la D (quinientos en romanos). Y \"en su lugar\" poner \"pesos\", que su símbolo ($) es una S. Queda SUEÑO, al dormir.",
+      "tag": null
+    },
+    {
+      "date": "2026-12-19",
+      "clue": "De por vida en una estatua. Murió. Es la persona que salió del personaje.",
+      "solution": "TATUAJE",
+      "author": "Franpa",
+      "definitionText": "De por vida",
+      "indicatorText": "Murió|que salió del",
+      "fillerText": "estatua|es|persona|personaje",
+      "hints": {
+        "definition": "La definición es \"De por vida\".",
+        "indicator": "Los indicadores son \"Murió\" y \"que salió del\". Ambos son de Sustracción, pero para diferentes rellenos.",
+        "filler": "El relleno es \"estatua\", \"es\", \"persona\" y \"personaje\". A estas palabras tendremos que aplicar el/los indicador/es."
+      },
+      "definition": "Dibujo o marca permanente en la piel hecho con tinta que queda de por vida.",
+      "wordplay": "\"Estatua. Murió. Es\" indica que ES \"murió\" en ESTATUA, quedando TATUA. \"Persona que salió del personaje\" indica sustraer PERSONA de PERSONAJE, quedando JE. TATUA + JE = TATUAJE, de por vida.",
+      "tag": null
+    },
+    {
+      "date": "2026-12-20",
+      "clue": "No tomó ni medio segundo esclarecerlo. Robo muy mal planificado.",
+      "solution": "SOBRIO",
+      "author": "Franpa",
+      "definitionText": "No tomó",
+      "indicatorText": "medio|segundo|muy mal planificado",
+      "fillerText": "ni|esclarecerlo|Robo",
+      "hints": {
+        "definition": "La definición es \"No tomó\".",
+        "indicator": "Los indicadores son \"medio\", \"segundo\" y \"muy mal planificado\". Dos son de Selector, pero de rellenos diferentes, y uno es de Anagrama.",
+        "filler": "El relleno es \"ni\", \"esclarecerlo\" y \"robo\"."
+      },
+      "definition": "Una persona no está borracha.",
+      "wordplay": "\"Ni medio\" indica tomar la mitad de NI, en este caso, la I. \"Segundo esclarecerlo\" indica tomar la segunda letra de \"eSclarecerlo\", la S. \"ROBO\" queda tal cual, y \"muy mal planificado indica anagrama de todo ISROBO. Que queda SOBRIO, que no tomó.",
       "tag": null
     }
   ]
