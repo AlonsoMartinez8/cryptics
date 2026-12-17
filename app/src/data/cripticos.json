@@ -1,7 +1,7 @@
 {
   "source": "https://cripticodiario.com",
-  "generatedAt": "2026-12-15T16:38:36.183Z",
-  "count": 67,
+  "generatedAt": "2026-12-17T03:10:05.186Z",
+  "count": 70,
   "puzzles": [
     {
       "date": "2026-10-15",
@@ -1140,6 +1140,57 @@
       },
       "definition": "Una persona no está borracha.",
       "wordplay": "\"Ni medio\" indica tomar la mitad de NI, en este caso, la I. \"Segundo esclarecerlo\" indica tomar la segunda letra de \"eSclarecerlo\", la S. \"ROBO\" queda tal cual, y \"muy mal planificado indica anagrama de todo ISROBO. Que queda SOBRIO, que no tomó.",
+      "tag": null
+    },
+    {
+      "date": "2026-12-21",
+      "clue": "Es excesivo, sin una razón da amor. ¡Sí, de locos!",
+      "solution": "DEMASIADO",
+      "author": "Franpa",
+      "definitionText": "Es excesivo",
+      "indicatorText": "sin|una|locos",
+      "fillerText": "razón|da amor. ¡Sí, de",
+      "hints": {
+        "definition": "La definición es \"Es excesivo\".",
+        "indicator": "Los indicadores son \"sin\", \"una\" y \"locos\". Uno es de Sustracción, uno de Selector y el otro de Anagrama.",
+        "filler": "El relleno es \"razón\" y \"da amor. ¡Sí, de\". A estas palabras tendremos que aplicar el/los indicador/es."
+      },
+      "definition": "En exceso o por encima de lo que se considera necesario.",
+      "wordplay": "\"una razón\" indica tomar una letra de \"Razón\", la R. \"Sin una razón\" indica entonces quitar la R del otro relleno, que es \"da amor. ¡Sí, de\". DAAMORSIDE - R = DAAMOSIDE. \"Locos\" indica Anagrama, quedando DEMASIADO, que es excesivo.",
+      "tag": null
+    },
+    {
+      "date": "2026-12-22",
+      "clue": "¿Dónde está detenido el auto inglés? Se escuchó un llantazo.",
+      "solution": "CARCEL",
+      "author": "Franpa",
+      "definitionText": "Dónde está detenido",
+      "indicatorText": "inglés|escuchó|un",
+      "fillerText": "auto|Se|llantazo",
+      "hints": {
+        "definition": "La definición es \"Donde está detenido\".",
+        "indicator": "Los indicadores son \"inglés\", \"escuchó\" y \"un\". Uno es de Traducción, uno de Homóforo, y el otro de Selector.",
+        "filler": "El relleno es \"auto\", \"Se\" y \"llantazo\". A estas palabras habrá que aplicar el/los indicador/es."
+      },
+      "definition": "Lugar destinado a encerrar y custodiar a personas detenidas por la ley.",
+      "wordplay": "\"el auto inglés\" es CAR. \"Se escuchó\" es CE (Homófono de \"se\"). \"Un llantazo\" indica tomar una letra de \"Llantazo\", la L. CAR + CE + L = CARCEL, donde está detenido.",
+      "tag": null
+    },
+    {
+      "date": "2026-12-23",
+      "clue": "¿¡LO mÁS PEQUEÑo!?",
+      "solution": "MINIMO",
+      "author": "Franpa",
+      "definitionText": "LO mÁS PEQUEÑo",
+      "indicatorText": "¿¡|!?",
+      "fillerText": " ",
+      "hints": {
+        "definition": "Este es un críptico especial en el que la definición es toda la superficie.",
+        "indicator": "El indicador son los signos \"¿¡ !?\". Indican que el críptico es un rebus. Significa que la definición es toda la pista, y se resuelve viendo cómo está escrita la superficie.",
+        "filler": "Este críptico es un rebus. Se resuelve mirando cómo está escrita la superficie."
+      },
+      "definition": "Lo más pequeño, bajo o reducido posible dentro de su clase.",
+      "wordplay": "Las únicas letras que están en minúscula son \"mo\". Como están en minúscula están chiquitas, están \"mini\". Entonces queda MINIMO, lo más pequeño.",
       "tag": null
     }
   ]
