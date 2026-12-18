@@ -1,7 +1,7 @@
 {
   "source": "https://cripticodiario.com",
-  "generatedAt": "2026-12-17T03:10:05.186Z",
-  "count": 70,
+  "generatedAt": "2026-12-18T02:02:13.558Z",
+  "count": 72,
   "puzzles": [
     {
       "date": "2026-10-15",
@@ -1093,6 +1093,23 @@
     },
     {
       "date": "2026-12-18",
+      "clue": "Los primos de Carlos menean sus fragancias.",
+      "solution": "AROMAS",
+      "author": "AleX",
+      "definitionText": "fragancias",
+      "indicatorText": "Los primos de",
+      "fillerText": "Carlos menean sus",
+      "hints": {
+        "definition": "La definición es \"fragancias\".",
+        "indicator": "El indicador es \"Los primos de\". Es un indicador de Selector poco común, indica seleccionar ciertas letras del relleno.",
+        "filler": "El relleno es \"Carlos menean sus\". A estas palabras tendremos que aplicar el/los indicador/es."
+      },
+      "definition": "Olores agradables, fragantes o característicos.",
+      "wordplay": "\"Los primos de\" indica seleccionar las letras ubicadas en las posiciones de los números primos (2, 3, 5, 7, 11, 13) de \"cARlOs MeneAn Sus\". Queda AROMAS, que son fragancias.",
+      "tag": null
+    },
+    {
+      "date": "2026-12-19",
       "clue": "El amo pierde quinientos pesos en su lugar al dormir.",
       "solution": "SUEÑO",
       "author": "xDeviant",
@@ -1106,23 +1123,6 @@
       },
       "definition": "Experiencias mentales, sensoriales o emocionales que ocurren mientras se duerme.",
       "wordplay": "El \"amo\" es el DUEÑO. \"Pierde quinientos\" indica quitar la D (quinientos en romanos). Y \"en su lugar\" poner \"pesos\", que su símbolo ($) es una S. Queda SUEÑO, al dormir.",
-      "tag": null
-    },
-    {
-      "date": "2026-12-19",
-      "clue": "De por vida en una estatua. Murió. Es la persona que salió del personaje.",
-      "solution": "TATUAJE",
-      "author": "Franpa",
-      "definitionText": "De por vida",
-      "indicatorText": "Murió|que salió del",
-      "fillerText": "estatua|es|persona|personaje",
-      "hints": {
-        "definition": "La definición es \"De por vida\".",
-        "indicator": "Los indicadores son \"Murió\" y \"que salió del\". Ambos son de Sustracción, pero para diferentes rellenos.",
-        "filler": "El relleno es \"estatua\", \"es\", \"persona\" y \"personaje\". A estas palabras tendremos que aplicar el/los indicador/es."
-      },
-      "definition": "Dibujo o marca permanente en la piel hecho con tinta que queda de por vida.",
-      "wordplay": "\"Estatua. Murió. Es\" indica que ES \"murió\" en ESTATUA, quedando TATUA. \"Persona que salió del personaje\" indica sustraer PERSONA de PERSONAJE, quedando JE. TATUA + JE = TATUAJE, de por vida.",
       "tag": null
     },
     {
@@ -1192,6 +1192,40 @@
       "definition": "Lo más pequeño, bajo o reducido posible dentro de su clase.",
       "wordplay": "Las únicas letras que están en minúscula son \"mo\". Como están en minúscula están chiquitas, están \"mini\". Entonces queda MINIMO, lo más pequeño.",
       "tag": null
+    },
+    {
+      "date": "2026-12-24",
+      "clue": "De por vida en una estatua. Murió. Es la persona que salió del personaje.",
+      "solution": "TATUAJE",
+      "author": "Franpa",
+      "definitionText": "De por vida",
+      "indicatorText": "Murió|que salió del",
+      "fillerText": "estatua|es|persona|personaje",
+      "hints": {
+        "definition": "La definición es \"De por vida\".",
+        "indicator": "Los indicadores son \"Murió\" y \"que salió del\". Ambos son de Sustracción, pero para diferentes rellenos.",
+        "filler": "El relleno es \"estatua\", \"es\", \"persona\" y \"personaje\". A estas palabras tendremos que aplicar el/los indicador/es."
+      },
+      "definition": "Dibujo o marca permanente en la piel hecho con tinta que queda de por vida.",
+      "wordplay": "\"Estatua. Murió. Es\" indica que ES \"murió\" en ESTATUA, quedando TATUA. \"Persona que salió del personaje\" indica sustraer PERSONA de PERSONAJE, quedando JE. TATUA + JE = TATUAJE, de por vida.",
+      "tag": null
+    },
+    {
+      "date": "2026-12-25",
+      "clue": "¡Arranca su acción navideña trayendo alegría!",
+      "solution": "SANTA",
+      "author": "Franpa",
+      "definitionText": "Arranca su acción navideña trayendo alegría",
+      "indicatorText": "Arranca",
+      "fillerText": "su acción navideña trayendo alegría",
+      "hints": {
+        "definition": "La definición es toda la superficie. Este críptico es un &lit.",
+        "indicator": "Los indicadores son los signos \"¡!\" y \"Arranca\". Los signos indican que el críptico es un &lit, osea que toda la superficie es definición y a la vez juego de palabras. El otro es de Selector.",
+        "filler": "El relleno es \"su acción navideña trayendo alegría\". A estas palabras tendremos que aplicar el/los indicador/es."
+      },
+      "definition": "Santa Claus: Papá Noel.",
+      "wordplay": "Los signos \"¡!\" indican que es un &lit: toda la superficie es la definición y a la vez el juego de palabras. \"Arranca\" indica tomar las iniciales de \"Su Acción Navideña Trayendo Alegría\". Queda SANTA (Santa Claus), que arranca su acción navideña trayendo alegría.",
+      "tag": "FELIZ NAVIDAD"
     }
   ]
 }
