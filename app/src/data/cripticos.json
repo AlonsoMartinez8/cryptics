@@ -1,7 +1,7 @@
 {
   "source": "https://cripticodiario.com",
-  "generatedAt": "2026-12-18T02:02:13.558Z",
-  "count": 72,
+  "generatedAt": "2026-12-19T01:58:14.999Z",
+  "count": 76,
   "puzzles": [
     {
       "date": "2026-10-15",
@@ -1127,19 +1127,19 @@
     },
     {
       "date": "2026-12-20",
-      "clue": "No tomó ni medio segundo esclarecerlo. Robo muy mal planificado.",
-      "solution": "SOBRIO",
-      "author": "Franpa",
-      "definitionText": "No tomó",
-      "indicatorText": "medio|segundo|muy mal planificado",
-      "fillerText": "ni|esclarecerlo|Robo",
+      "clue": "En Roma estaban dementes: todos volaban cabezas sin fin por un símbolo de poder.",
+      "solution": "MORADO",
+      "author": "Bob",
+      "definitionText": "un símbolo de poder",
+      "indicatorText": "En|estaban dementes|volaban cabezas|sin fin",
+      "fillerText": "Roma|todos",
       "hints": {
-        "definition": "La definición es \"No tomó\".",
-        "indicator": "Los indicadores son \"medio\", \"segundo\" y \"muy mal planificado\". Dos son de Selector, pero de rellenos diferentes, y uno es de Anagrama.",
-        "filler": "El relleno es \"ni\", \"esclarecerlo\" y \"robo\"."
+        "definition": "La definición es \"un símbolo de poder\".",
+        "indicator": "Los indicadore son \"En (...) estaban dementes\", \"volaban cabezas\" y \"sin fin\". Uno es de Anagrama y los otros dos son se Sustracción.",
+        "filler": "El relleno es \"Roma\" y \"todos\". A estas palabras tendremos que aplicar el/los indicador/es."
       },
-      "definition": "Una persona no está borracha.",
-      "wordplay": "\"Ni medio\" indica tomar la mitad de NI, en este caso, la I. \"Segundo esclarecerlo\" indica tomar la segunda letra de \"eSclarecerlo\", la S. \"ROBO\" queda tal cual, y \"muy mal planificado indica anagrama de todo ISROBO. Que queda SOBRIO, que no tomó.",
+      "definition": "El morado es el emblema histórico de los reyes y el poder monárquico.",
+      "wordplay": "\"En Roma estaban dementes\" indica anagramar ROMA, quedando MORA. \"todos volaban cabezas\" indica quitar las dos primeras letras (las \"cabezas\") de TODOS, quedando DOS. \"sin fin\" indica quitar la S, quedando DO. MORA + DO = MORADO, un símbolo de poder.",
       "tag": null
     },
     {
@@ -1226,6 +1226,74 @@
       "definition": "Santa Claus: Papá Noel.",
       "wordplay": "Los signos \"¡!\" indican que es un &lit: toda la superficie es la definición y a la vez el juego de palabras. \"Arranca\" indica tomar las iniciales de \"Su Acción Navideña Trayendo Alegría\". Queda SANTA (Santa Claus), que arranca su acción navideña trayendo alegría.",
       "tag": "FELIZ NAVIDAD"
+    },
+    {
+      "date": "2026-12-26",
+      "clue": "No tomó ni medio segundo esclarecerlo. Robo muy mal planificado.",
+      "solution": "SOBRIO",
+      "author": "Franpa",
+      "definitionText": "No tomó",
+      "indicatorText": "medio|segundo|muy mal planificado",
+      "fillerText": "ni|esclarecerlo|Robo",
+      "hints": {
+        "definition": "La definición es \"No tomó\".",
+        "indicator": "Los indicadores son \"medio\", \"segundo\" y \"muy mal planificado\". Dos son de Selector, pero de rellenos diferentes, y uno es de Anagrama.",
+        "filler": "El relleno es \"ni\", \"esclarecerlo\" y \"robo\"."
+      },
+      "definition": "Una persona no está borracha.",
+      "wordplay": "\"Ni medio\" indica tomar la mitad de NI, en este caso, la I. \"Segundo esclarecerlo\" indica tomar la segunda letra de \"eSclarecerlo\", la S. \"ROBO\" queda tal cual, y \"muy mal planificado indica anagrama de todo ISROBO. Que queda SOBRIO, que no tomó.",
+      "tag": null
+    },
+    {
+      "date": "2026-12-27",
+      "clue": "Piel sin un emoliente adecuado empieza a entrar en conflicto.",
+      "solution": "PELEA",
+      "author": "Franpa",
+      "definitionText": "entrar en conflicto",
+      "indicatorText": "sin|empieza",
+      "fillerText": "Piel|un|emoliente adecuado",
+      "hints": {
+        "definition": "La definición es \"entrar en conflicto\".",
+        "indicator": "Los indicadore son \"sin\" y \"empieza\". Uno es de Sustracción y el otro de Selector.",
+        "filler": "El relleno es \"Piel\", \"un\" y \"emoliente adecuado\". Tendremos que buscar un sustituto para uno de ellos, y aplicar el/los indicador/es."
+      },
+      "definition": "Enfrentamiento físico o verbal provocado por un conflicto.",
+      "wordplay": "\"Piel sin un\" indica quitar la I (que es uno en romanos), quedando PEL. \"emoliente adecuado empieza\" indica tomar las iniciales de \"Emoliente Adecuado\", EA. PEL + EA = PELEA, entrar en conflicto.",
+      "tag": null
+    },
+    {
+      "date": "2026-12-28",
+      "clue": "¿La vaca es mascota en Inglaterra? ¿O veneración?",
+      "solution": "RESPETO",
+      "author": "Franpa",
+      "definitionText": "veneración",
+      "indicatorText": "en Inglaterra",
+      "fillerText": "vaca|mascota|O",
+      "hints": {
+        "definition": "La definición es \"veneración\".",
+        "indicator": "El indicador es \"en Inglaterra\", es de Traducción.",
+        "filler": "El relleno es \"vaca\", \"mascota\" y \"O\". Habrá que buscar un sustituto para uno de ellos, y aplicar el/los indicador/es."
+      },
+      "definition": "Sentimiento de veneración y consideración hacia alguien o algo por su valor, dignidad o autoridad.",
+      "wordplay": "\"La vaca\" es RES. \"Mascota en Inglaterra\" es PET (traducción al inglés). La O queda tal cual. RES + PET + O = RESPETO, veneración.",
+      "tag": null
+    },
+    {
+      "date": "2026-12-29",
+      "clue": "¿¡lAS CONDICIONeS OCULTAS EN EL CONtraTO!?",
+      "solution": "LETRA CHICA",
+      "author": "Franpa",
+      "definitionText": "lAS CONDICIONeS OCULTAS EN EL CONtraTO",
+      "indicatorText": " ",
+      "fillerText": " ",
+      "hints": {
+        "definition": "Este críptico es un Rebus, la superficie completa es la definición.",
+        "indicator": "El indicador son los signos \"¿¡ !?\", indican que el críptico es un Rebus. La superficie completa es definición se resuelve mirando cómo está escrito.",
+        "filler": "El críptico es un Rebus, se resuelve mirando cómo está escrito."
+      },
+      "definition": "Condiciones, restricciones o costos ocultos de un contrato.",
+      "wordplay": "El críptico es un Rebus, toda la superficie es la definición y se resuelve mirando cómo está hecho. Las únicas letras en minúscula forman la palabra \"letra\". Entonces queda LETRA CHICA, las condiciones ocultas en el contrato.",
+      "tag": null
     }
   ]
 }
