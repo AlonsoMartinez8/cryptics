@@ -1,7 +1,7 @@
 {
   "source": "https://cripticodiario.com",
-  "generatedAt": "2026-12-19T01:58:14.999Z",
-  "count": 76,
+  "generatedAt": "2026-12-20T01:46:51.767Z",
+  "count": 77,
   "puzzles": [
     {
       "date": "2026-10-15",
@@ -1144,19 +1144,19 @@
     },
     {
       "date": "2026-12-21",
-      "clue": "Es excesivo, sin una razón da amor. ¡Sí, de locos!",
-      "solution": "DEMASIADO",
-      "author": "Franpa",
-      "definitionText": "Es excesivo",
-      "indicatorText": "sin|una|locos",
-      "fillerText": "razón|da amor. ¡Sí, de",
+      "clue": "¡Óigase de vuelta! El líder de Patricio Rey previamente canta un futuro que llega.",
+      "solution": "PRESAGIO",
+      "author": "Argiope",
+      "definitionText": "canta un futuro que llega",
+      "indicatorText": "de vuelta|El líder de|previamente",
+      "fillerText": "Óigase|Patricio Rey",
       "hints": {
-        "definition": "La definición es \"Es excesivo\".",
-        "indicator": "Los indicadores son \"sin\", \"una\" y \"locos\". Uno es de Sustracción, uno de Selector y el otro de Anagrama.",
-        "filler": "El relleno es \"razón\" y \"da amor. ¡Sí, de\". A estas palabras tendremos que aplicar el/los indicador/es."
+        "definition": "La definición es \"canta un futuro que llega\".",
+        "indicator": "Los indicadores son \"de vuelta\", \"El líder de\" y \"previamente\". Uno es de Reverso, uno de Selector, y el otro indica que un relleno va antes que el otro.",
+        "filler": "El relleno es \"Óigase\" y \"Patricio Rey\". A estas palabras tendremos que aplicar el/los indicador/es."
       },
-      "definition": "En exceso o por encima de lo que se considera necesario.",
-      "wordplay": "\"una razón\" indica tomar una letra de \"Razón\", la R. \"Sin una razón\" indica entonces quitar la R del otro relleno, que es \"da amor. ¡Sí, de\". DAAMORSIDE - R = DAAMOSIDE. \"Locos\" indica Anagrama, quedando DEMASIADO, que es excesivo.",
+      "definition": "Señal, indicio o intuición que anuncia o advierte un suceso futuro.",
+      "wordplay": "\"Óigase de vuelta\" indica invertir la palabra OIGASE, osea ESAGIO. \"El líder de Patricio Rey\" son las iniciales, PR. \"Previamente\" indica que PR va antes de ESAGIO, quedando PRESAGIO, que canta un futuro que llega.",
       "tag": null
     },
     {
@@ -1293,6 +1293,23 @@
       },
       "definition": "Condiciones, restricciones o costos ocultos de un contrato.",
       "wordplay": "El críptico es un Rebus, toda la superficie es la definición y se resuelve mirando cómo está hecho. Las únicas letras en minúscula forman la palabra \"letra\". Entonces queda LETRA CHICA, las condiciones ocultas en el contrato.",
+      "tag": null
+    },
+    {
+      "date": "2026-12-30",
+      "clue": "Es excesivo, sin una razón da amor. ¡Sí, de locos!",
+      "solution": "DEMASIADO",
+      "author": "Franpa",
+      "definitionText": "Es excesivo",
+      "indicatorText": "sin|una|locos",
+      "fillerText": "razón|da amor. ¡Sí, de",
+      "hints": {
+        "definition": "La definición es \"Es excesivo\".",
+        "indicator": "Los indicadores son \"sin\", \"una\" y \"locos\". Uno es de Sustracción, uno de Selector y el otro de Anagrama.",
+        "filler": "El relleno es \"razón\" y \"da amor. ¡Sí, de\". A estas palabras tendremos que aplicar el/los indicador/es."
+      },
+      "definition": "En exceso o por encima de lo que se considera necesario.",
+      "wordplay": "\"una razón\" indica tomar una letra de \"Razón\", la R. \"Sin una razón\" indica entonces quitar la R del otro relleno, que es \"da amor. ¡Sí, de\". DAAMORSIDE - R = DAAMOSIDE. \"Locos\" indica Anagrama, quedando DEMASIADO, que es excesivo.",
       "tag": null
     }
   ]
