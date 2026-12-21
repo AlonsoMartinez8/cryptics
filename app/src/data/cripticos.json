@@ -1,7 +1,7 @@
 {
   "source": "https://cripticodiario.com",
-  "generatedAt": "2026-12-20T01:46:51.767Z",
-  "count": 77,
+  "generatedAt": "2026-12-21T01:57:14.127Z",
+  "count": 78,
   "puzzles": [
     {
       "date": "2026-10-15",
@@ -1161,19 +1161,19 @@
     },
     {
       "date": "2026-12-22",
-      "clue": "¿Dónde está detenido el auto inglés? Se escuchó un llantazo.",
-      "solution": "CARCEL",
-      "author": "Franpa",
-      "definitionText": "Dónde está detenido",
-      "indicatorText": "inglés|escuchó|un",
-      "fillerText": "auto|Se|llantazo",
+      "clue": "Es igual a y ma, e y me, i y mi, u y mu.",
+      "solution": "SINONIMO",
+      "author": "AleX",
+      "definitionText": "Es igual",
+      "indicatorText": " ",
+      "fillerText": "a y ma, e y me, i y mi, u y mu",
       "hints": {
-        "definition": "La definición es \"Donde está detenido\".",
-        "indicator": "Los indicadores son \"inglés\", \"escuchó\" y \"un\". Uno es de Traducción, uno de Homóforo, y el otro de Selector.",
-        "filler": "El relleno es \"auto\", \"Se\" y \"llantazo\". A estas palabras habrá que aplicar el/los indicador/es."
+        "definition": "La definición es \"Es igual\".",
+        "indicator": "Este críptico no tiene indicadores, se resuelve viendo lo que está escrito...",
+        "filler": "El relleno es \"a y ma, e y me, i y mi, u y mu\". No tendremos que buscar sustitutos, sino analizar la secuencia..."
       },
-      "definition": "Lugar destinado a encerrar y custodiar a personas detenidas por la ley.",
-      "wordplay": "\"el auto inglés\" es CAR. \"Se escuchó\" es CE (Homófono de \"se\"). \"Un llantazo\" indica tomar una letra de \"Llantazo\", la L. CAR + CE + L = CARCEL, donde está detenido.",
+      "definition": "Palabra o expresión que tiene un significado igual al de otra.",
+      "wordplay": "Vemos que a la secuencia \"a y ma, e y me, i y mi, u y mu\", le falta \"o y mo\", entonces tenemos SIN O NI MO. SINÓNIMO, que es igual.",
       "tag": null
     },
     {
@@ -1310,6 +1310,23 @@
       },
       "definition": "En exceso o por encima de lo que se considera necesario.",
       "wordplay": "\"una razón\" indica tomar una letra de \"Razón\", la R. \"Sin una razón\" indica entonces quitar la R del otro relleno, que es \"da amor. ¡Sí, de\". DAAMORSIDE - R = DAAMOSIDE. \"Locos\" indica Anagrama, quedando DEMASIADO, que es excesivo.",
+      "tag": null
+    },
+    {
+      "date": "2026-12-31",
+      "clue": "¿Dónde está detenido el auto inglés? Se escuchó un llantazo.",
+      "solution": "CARCEL",
+      "author": "Franpa",
+      "definitionText": "Dónde está detenido",
+      "indicatorText": "inglés|escuchó|un",
+      "fillerText": "auto|Se|llantazo",
+      "hints": {
+        "definition": "La definición es \"Donde está detenido\".",
+        "indicator": "Los indicadores son \"inglés\", \"escuchó\" y \"un\". Uno es de Traducción, uno de Homóforo, y el otro de Selector.",
+        "filler": "El relleno es \"auto\", \"Se\" y \"llantazo\". A estas palabras habrá que aplicar el/los indicador/es."
+      },
+      "definition": "Lugar destinado a encerrar y custodiar a personas detenidas por la ley.",
+      "wordplay": "\"el auto inglés\" es CAR. \"Se escuchó\" es CE (Homófono de \"se\"). \"Un llantazo\" indica tomar una letra de \"Llantazo\", la L. CAR + CE + L = CARCEL, donde está detenido.",
       "tag": null
     }
   ]
