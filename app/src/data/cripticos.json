@@ -1,7 +1,7 @@
 {
   "source": "https://cripticodiario.com",
-  "generatedAt": "2026-12-21T01:57:14.127Z",
-  "count": 78,
+  "generatedAt": "2026-12-22T03:46:37.669Z",
+  "count": 84,
   "puzzles": [
     {
       "date": "2026-10-15",
@@ -1178,36 +1178,36 @@
     },
     {
       "date": "2026-12-23",
-      "clue": "¿¡LO mÁS PEQUEÑo!?",
-      "solution": "MINIMO",
-      "author": "Franpa",
-      "definitionText": "LO mÁS PEQUEÑo",
-      "indicatorText": "¿¡|!?",
-      "fillerText": " ",
+      "clue": "Fue atraído locamente tras el inicio del beso, le hizo papilla.",
+      "solution": "BATIDORA",
+      "author": "AitorR",
+      "definitionText": "le hizo papilla",
+      "indicatorText": "locamente|tras|el inicio del",
+      "fillerText": "atraído|beso",
       "hints": {
-        "definition": "Este es un críptico especial en el que la definición es toda la superficie.",
-        "indicator": "El indicador son los signos \"¿¡ !?\". Indican que el críptico es un rebus. Significa que la definición es toda la pista, y se resuelve viendo cómo está escrita la superficie.",
-        "filler": "Este críptico es un rebus. Se resuelve mirando cómo está escrita la superficie."
+        "definition": "La definición es \"le hizo papilla\".",
+        "indicator": "Los indicadores son \"locamente\", \"tras\" y \"el inicio del\". Uno es de Anagrama, otro indica en qué orden van los rellenos, y el otro es de Selector.",
+        "filler": "El relleno es \"atraído\" y \"beso\". A estas palabras tendremos que aplicar el/los indicador/es."
       },
-      "definition": "Lo más pequeño, bajo o reducido posible dentro de su clase.",
-      "wordplay": "Las únicas letras que están en minúscula son \"mo\". Como están en minúscula están chiquitas, están \"mini\". Entonces queda MINIMO, lo más pequeño.",
+      "definition": "Electrodoméstico que tritura alimentos hasta volverlos papilla.",
+      "wordplay": "\"atraído locamente\" indica anagramar ATRAIDO, en este caso ATIDORA. \"tras el inicio del Beso\" indica tomar la B (inicial de \"beso\") y poner ATIDORA \"tras\" B. Queda BATIDORA, que le hizo papilla.",
       "tag": null
     },
     {
       "date": "2026-12-24",
-      "clue": "De por vida en una estatua. Murió. Es la persona que salió del personaje.",
-      "solution": "TATUAJE",
-      "author": "Franpa",
-      "definitionText": "De por vida",
-      "indicatorText": "Murió|que salió del",
-      "fillerText": "estatua|es|persona|personaje",
+      "clue": "Dicen que has hecho una espera paciente.",
+      "solution": "ACECHO",
+      "author": "santicavs27",
+      "definitionText": "una espera paciente",
+      "indicatorText": "Dicen que",
+      "fillerText": "has hecho",
       "hints": {
-        "definition": "La definición es \"De por vida\".",
-        "indicator": "Los indicadores son \"Murió\" y \"que salió del\". Ambos son de Sustracción, pero para diferentes rellenos.",
-        "filler": "El relleno es \"estatua\", \"es\", \"persona\" y \"personaje\". A estas palabras tendremos que aplicar el/los indicador/es."
+        "definition": "La definición es \"una espera paciente\".",
+        "indicator": "El indicador es \"Dicen que\", es de Homófono.",
+        "filler": "El relleno es \"has hecho\". A estas palabras tendremos que aplicar el/los indicador/es."
       },
-      "definition": "Dibujo o marca permanente en la piel hecho con tinta que queda de por vida.",
-      "wordplay": "\"Estatua. Murió. Es\" indica que ES \"murió\" en ESTATUA, quedando TATUA. \"Persona que salió del personaje\" indica sustraer PERSONA de PERSONAJE, quedando JE. TATUA + JE = TATUAJE, de por vida.",
+      "definition": "Acción de observar, vigilar o esperar a escondidas y con cautela.",
+      "wordplay": "\"Dicen que has hecho\" indica Homófono de \"has hecho\", que puede leerse como ACECHO, una espera paciente.",
       "tag": null
     },
     {
@@ -1229,54 +1229,54 @@
     },
     {
       "date": "2026-12-26",
-      "clue": "No tomó ni medio segundo esclarecerlo. Robo muy mal planificado.",
-      "solution": "SOBRIO",
-      "author": "Franpa",
-      "definitionText": "No tomó",
-      "indicatorText": "medio|segundo|muy mal planificado",
-      "fillerText": "ni|esclarecerlo|Robo",
+      "clue": "¿¡_o es_á dond_ estaba!?",
+      "solution": "FALTANTE",
+      "author": "ElWey",
+      "definitionText": "_o es_á dond_ estaba",
+      "indicatorText": "¿¡|!?",
+      "fillerText": " ",
       "hints": {
-        "definition": "La definición es \"No tomó\".",
-        "indicator": "Los indicadores son \"medio\", \"segundo\" y \"muy mal planificado\". Dos son de Selector, pero de rellenos diferentes, y uno es de Anagrama.",
-        "filler": "El relleno es \"ni\", \"esclarecerlo\" y \"robo\"."
+        "definition": "Este es un críptico especial en el que la definición es toda la superficie.",
+        "indicator": "El indicador son los signos \"¿¡ !?\". Indican que el críptico es un rebus. Significa que la definición es toda la pista, y se resuelve viendo cómo está escrita la superficie.",
+        "filler": "El críptico es un Rebus, se resuelve mirando cómo está escrito."
       },
-      "definition": "Una persona no está borracha.",
-      "wordplay": "\"Ni medio\" indica tomar la mitad de NI, en este caso, la I. \"Segundo esclarecerlo\" indica tomar la segunda letra de \"eSclarecerlo\", la S. \"ROBO\" queda tal cual, y \"muy mal planificado indica anagrama de todo ISROBO. Que queda SOBRIO, que no tomó.",
+      "definition": "Algo o alguien que no está donde debería estar.",
+      "wordplay": "Este críptico es un Rebus, significa que la superficie completa es la definición, y se resuelve viendo cómo está escrita. En este caso, a la frase le faltan las letras NTE, en ese orden. Entonces queda FALTANTE, que no está donde estaba.",
       "tag": null
     },
     {
       "date": "2026-12-27",
-      "clue": "Piel sin un emoliente adecuado empieza a entrar en conflicto.",
-      "solution": "PELEA",
-      "author": "Franpa",
-      "definitionText": "entrar en conflicto",
-      "indicatorText": "sin|empieza",
-      "fillerText": "Piel|un|emoliente adecuado",
+      "clue": "Los primeros Reyes Magos del desierto se marean en las dunas sin ropa.",
+      "solution": "DESNUDAS",
+      "author": "gorkapesa",
+      "definitionText": "sin ropa",
+      "indicatorText": "Los primeros Reyes Magos del|se marean en las",
+      "fillerText": "desierto|dunas",
       "hints": {
-        "definition": "La definición es \"entrar en conflicto\".",
-        "indicator": "Los indicadore son \"sin\" y \"empieza\". Uno es de Sustracción y el otro de Selector.",
-        "filler": "El relleno es \"Piel\", \"un\" y \"emoliente adecuado\". Tendremos que buscar un sustituto para uno de ellos, y aplicar el/los indicador/es."
+        "definition": "La definición es \"sin ropa\".",
+        "indicator": "Los indicadores son \"Los primeros Reyes Magos del\" y \"se marean en las\". Uno es un Selector especial, que indica seleccionar cierta cantidad de letras de un relleno. El otro es de Anagrama.",
+        "filler": "El relleno es \"desierto\" y \"dunas\". A estas palabras tendremos que aplicar el/los indicador/es."
       },
-      "definition": "Enfrentamiento físico o verbal provocado por un conflicto.",
-      "wordplay": "\"Piel sin un\" indica quitar la I (que es uno en romanos), quedando PEL. \"emoliente adecuado empieza\" indica tomar las iniciales de \"Emoliente Adecuado\", EA. PEL + EA = PELEA, entrar en conflicto.",
+      "definition": "Que no lleva ropa.",
+      "wordplay": "\"Los primeros Reyes Magos\" indica seleccionar las 3 primeras letras del relleno \"desierto\" (son 3 Reyes Magos), osea DES. \"se marean en las dunas\" indica Anagrama de DUNAS, quedando NUDAS. DES + NUDAS = DESNUDAS, sin ropa.",
       "tag": null
     },
     {
       "date": "2026-12-28",
-      "clue": "¿La vaca es mascota en Inglaterra? ¿O veneración?",
-      "solution": "RESPETO",
-      "author": "Franpa",
-      "definitionText": "veneración",
-      "indicatorText": "en Inglaterra",
-      "fillerText": "vaca|mascota|O",
+      "clue": "Todos los pibes o vagos maltratan negligentemente un subibaja con la bisagra circular que sólo baja.",
+      "solution": "TOBOGAN",
+      "author": "Galo",
+      "definitionText": "que sólo baja",
+      "indicatorText": "un subibaja con la bisagra circular",
+      "fillerText": "Todos los pibes o vagos maltratan negligentemente",
       "hints": {
-        "definition": "La definición es \"veneración\".",
-        "indicator": "El indicador es \"en Inglaterra\", es de Traducción.",
-        "filler": "El relleno es \"vaca\", \"mascota\" y \"O\". Habrá que buscar un sustituto para uno de ellos, y aplicar el/los indicador/es."
+        "definition": "La definición es \"que sólo baja\".",
+        "indicator": "El indicador es \"un subibaja con la bisagra circular\". Es un Selector especial, indica ir tomando letras en distintas posiciones en cada palabra del relleno, cambiando de dirección en algo \"circular\".",
+        "filler": "El relleno es \"Todos los pibes o vagos maltratan negligentemente\". A estas palabras tendremos que aplicar el/los indicador/es."
       },
-      "definition": "Sentimiento de veneración y consideración hacia alguien o algo por su valor, dignidad o autoridad.",
-      "wordplay": "\"La vaca\" es RES. \"Mascota en Inglaterra\" es PET (traducción al inglés). La O queda tal cual. RES + PET + O = RESPETO, veneración.",
-      "tag": null
+      "definition": "Rampa de juegos en la que uno se desliza y solo baja.",
+      "wordplay": "\"un subibaja con la bisagra circular\" indica ir tomando letras de forma creciente hasta la \"o\" y luego de forma decreciente, en el relleno \"Todos lOs piBes O vaGos mAltratan Negligentemente\". Queda TOBOGÁN, que sólo baja.",
+      "tag": "MUY DIFÍCIL"
     },
     {
       "date": "2026-12-29",
@@ -1327,6 +1327,108 @@
       },
       "definition": "Lugar destinado a encerrar y custodiar a personas detenidas por la ley.",
       "wordplay": "\"el auto inglés\" es CAR. \"Se escuchó\" es CE (Homófono de \"se\"). \"Un llantazo\" indica tomar una letra de \"Llantazo\", la L. CAR + CE + L = CARCEL, donde está detenido.",
+      "tag": null
+    },
+    {
+      "date": "2027-01-01",
+      "clue": "Un milímetro de xanax extremo para vivir sin realidad virtual en esta nueva etapa.",
+      "solution": "2027",
+      "author": "Franpa",
+      "definitionText": "esta nueva etapa",
+      "indicatorText": "extremo|sin",
+      "fillerText": "milímetro|xanax|vivir|realidad virtual",
+      "hints": {
+        "definition": "La definición es \"esta nueva etapa\".",
+        "indicator": "Los indicadores son \"extremo\" y \"sin\". Uno es de Selector y el otro de Sustracción.",
+        "filler": "El relleno es \"milímetro\", \"xanax\", \"vivir\" y \"realidad virtual\". Habrá que buscar sustitutos para dos de ellos, y aplicar los indicadores."
+      },
+      "definition": "Nuevo año, nueva etapa.",
+      "wordplay": "\"Milímetro\" es MM. \"xanax extremo\" indica tomar los extremos de XanaX, XX. \"Vivir sin realidad virtual\" indica quitar VR (como se conoce a la realidad virtual) de VIVIR, quedando VII. MMXXVII es 2027 en romanos, esta nueva etapa.",
+      "tag": null
+    },
+    {
+      "date": "2027-01-02",
+      "clue": "¿¡LO mÁS PEQUEÑo!?",
+      "solution": "MINIMO",
+      "author": "Franpa",
+      "definitionText": "LO mÁS PEQUEÑo",
+      "indicatorText": "¿¡|!?",
+      "fillerText": " ",
+      "hints": {
+        "definition": "Este es un críptico especial en el que la definición es toda la superficie.",
+        "indicator": "El indicador son los signos \"¿¡ !?\". Indican que el críptico es un rebus. Significa que la definición es toda la pista, y se resuelve viendo cómo está escrita la superficie.",
+        "filler": "Este críptico es un rebus. Se resuelve mirando cómo está escrita la superficie."
+      },
+      "definition": "Lo más pequeño, bajo o reducido posible dentro de su clase.",
+      "wordplay": "Las únicas letras que están en minúscula son \"mo\". Como están en minúscula están chiquitas, están \"mini\". Entonces queda MINIMO, lo más pequeño.",
+      "tag": null
+    },
+    {
+      "date": "2027-01-03",
+      "clue": "De por vida en una estatua. Murió. Es la persona que salió del personaje.",
+      "solution": "TATUAJE",
+      "author": "Franpa",
+      "definitionText": "De por vida",
+      "indicatorText": "Murió|que salió del",
+      "fillerText": "estatua|es|persona|personaje",
+      "hints": {
+        "definition": "La definición es \"De por vida\".",
+        "indicator": "Los indicadores son \"Murió\" y \"que salió del\". Ambos son de Sustracción, pero para diferentes rellenos.",
+        "filler": "El relleno es \"estatua\", \"es\", \"persona\" y \"personaje\". A estas palabras tendremos que aplicar el/los indicador/es."
+      },
+      "definition": "Dibujo o marca permanente en la piel hecho con tinta que queda de por vida.",
+      "wordplay": "\"Estatua. Murió. Es\" indica que ES \"murió\" en ESTATUA, quedando TATUA. \"Persona que salió del personaje\" indica sustraer PERSONA de PERSONAJE, quedando JE. TATUA + JE = TATUAJE, de por vida.",
+      "tag": null
+    },
+    {
+      "date": "2027-01-04",
+      "clue": "No tomó ni medio segundo esclarecerlo. Robo muy mal planificado.",
+      "solution": "SOBRIO",
+      "author": "Franpa",
+      "definitionText": "No tomó",
+      "indicatorText": "medio|segundo|muy mal planificado",
+      "fillerText": "ni|esclarecerlo|Robo",
+      "hints": {
+        "definition": "La definición es \"No tomó\".",
+        "indicator": "Los indicadores son \"medio\", \"segundo\" y \"muy mal planificado\". Dos son de Selector, pero de rellenos diferentes, y uno es de Anagrama.",
+        "filler": "El relleno es \"ni\", \"esclarecerlo\" y \"robo\"."
+      },
+      "definition": "Una persona no está borracha.",
+      "wordplay": "\"Ni medio\" indica tomar la mitad de NI, en este caso, la I. \"Segundo esclarecerlo\" indica tomar la segunda letra de \"eSclarecerlo\", la S. \"ROBO\" queda tal cual, y \"muy mal planificado indica anagrama de todo ISROBO. Que queda SOBRIO, que no tomó.",
+      "tag": null
+    },
+    {
+      "date": "2027-01-05",
+      "clue": "Piel sin un emoliente adecuado empieza a entrar en conflicto.",
+      "solution": "PELEA",
+      "author": "Franpa",
+      "definitionText": "entrar en conflicto",
+      "indicatorText": "sin|empieza",
+      "fillerText": "Piel|un|emoliente adecuado",
+      "hints": {
+        "definition": "La definición es \"entrar en conflicto\".",
+        "indicator": "Los indicadore son \"sin\" y \"empieza\". Uno es de Sustracción y el otro de Selector.",
+        "filler": "El relleno es \"Piel\", \"un\" y \"emoliente adecuado\". Tendremos que buscar un sustituto para uno de ellos, y aplicar el/los indicador/es."
+      },
+      "definition": "Enfrentamiento físico o verbal provocado por un conflicto.",
+      "wordplay": "\"Piel sin un\" indica quitar la I (que es uno en romanos), quedando PEL. \"emoliente adecuado empieza\" indica tomar las iniciales de \"Emoliente Adecuado\", EA. PEL + EA = PELEA, entrar en conflicto.",
+      "tag": null
+    },
+    {
+      "date": "2027-01-06",
+      "clue": "¿La vaca es mascota en Inglaterra? ¿O veneración?",
+      "solution": "RESPETO",
+      "author": "Franpa",
+      "definitionText": "veneración",
+      "indicatorText": "en Inglaterra",
+      "fillerText": "vaca|mascota|O",
+      "hints": {
+        "definition": "La definición es \"veneración\".",
+        "indicator": "El indicador es \"en Inglaterra\", es de Traducción.",
+        "filler": "El relleno es \"vaca\", \"mascota\" y \"O\". Habrá que buscar un sustituto para uno de ellos, y aplicar el/los indicador/es."
+      },
+      "definition": "Sentimiento de veneración y consideración hacia alguien o algo por su valor, dignidad o autoridad.",
+      "wordplay": "\"La vaca\" es RES. \"Mascota en Inglaterra\" es PET (traducción al inglés). La O queda tal cual. RES + PET + O = RESPETO, veneración.",
       "tag": null
     }
   ]
