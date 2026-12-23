@@ -1,7 +1,7 @@
 {
   "source": "https://cripticodiario.com",
-  "generatedAt": "2026-12-22T03:46:37.669Z",
-  "count": 84,
+  "generatedAt": "2026-12-23T03:14:11.669Z",
+  "count": 86,
   "puzzles": [
     {
       "date": "2026-10-15",
@@ -1149,14 +1149,14 @@
       "author": "Argiope",
       "definitionText": "canta un futuro que llega",
       "indicatorText": "de vuelta|El líder de|previamente",
-      "fillerText": "Óigase|Patricio Rey",
+      "fillerText": "Óigase|Patricio|Rey",
       "hints": {
         "definition": "La definición es \"canta un futuro que llega\".",
         "indicator": "Los indicadores son \"de vuelta\", \"El líder de\" y \"previamente\". Uno es de Reverso, uno de Selector, y el otro indica que un relleno va antes que el otro.",
-        "filler": "El relleno es \"Óigase\" y \"Patricio Rey\". A estas palabras tendremos que aplicar el/los indicador/es."
+        "filler": "El relleno es \"Óigase\", \"Patricio\" y \"Rey\". Tendremos que buscar un sustituto para una de ellas y aplicar el/los indicador/es."
       },
       "definition": "Señal, indicio o intuición que anuncia o advierte un suceso futuro.",
-      "wordplay": "\"Óigase de vuelta\" indica invertir la palabra OIGASE, osea ESAGIO. \"El líder de Patricio Rey\" son las iniciales, PR. \"Previamente\" indica que PR va antes de ESAGIO, quedando PRESAGIO, que canta un futuro que llega.",
+      "wordplay": "\"Óigase de vuelta\" indica invertir la palabra OIGASE, osea ESAGIO. \"El líder de Patricio\" es la inicial, P. \"Rey\" es la R, por notación de ajedrez. \"Previamente\" indica que PR va antes de ESAGIO, quedando PRESAGIO, que canta un futuro que llega.",
       "tag": null
     },
     {
@@ -1195,19 +1195,19 @@
     },
     {
       "date": "2026-12-24",
-      "clue": "Dicen que has hecho una espera paciente.",
-      "solution": "ACECHO",
-      "author": "santicavs27",
-      "definitionText": "una espera paciente",
-      "indicatorText": "Dicen que",
-      "fillerText": "has hecho",
+      "clue": "Caballo que vino desnudo a la torre con la primera banda.",
+      "solution": "CINTA",
+      "author": "Franpa",
+      "definitionText": "banda",
+      "indicatorText": "desnudo",
+      "fillerText": "Caballo|vino|torre|la primera",
       "hints": {
-        "definition": "La definición es \"una espera paciente\".",
-        "indicator": "El indicador es \"Dicen que\", es de Homófono.",
-        "filler": "El relleno es \"has hecho\". A estas palabras tendremos que aplicar el/los indicador/es."
+        "definition": "La definición es \"banda\".",
+        "indicator": "El indicador es \"desnudo\", es de Sustracción.",
+        "filler": "El relleno es \"Caballo\", \"vino\", \"torre\", \"la primera\". Habrá que buscar sustitutos para 3 de ellos, y aplicar el/los indicador/es."
       },
-      "definition": "Acción de observar, vigilar o esperar a escondidas y con cautela.",
-      "wordplay": "\"Dicen que has hecho\" indica Homófono de \"has hecho\", que puede leerse como ACECHO, una espera paciente.",
+      "definition": "Banda fina y flexible de tela, plástico, papel o metal que sirve para atar o pegar.",
+      "wordplay": "\"Caballo\" es la C por notación de ajedrez. \"vino desnudo\" indica quitarle la ropa (lo que cubre) a \"vino\", quedando IN. \"torre\" es la T por notación de ajedrez. \"la primera\" es la A. C + IN + T + A = CINTA, una banda.",
       "tag": null
     },
     {
@@ -1429,6 +1429,40 @@
       },
       "definition": "Sentimiento de veneración y consideración hacia alguien o algo por su valor, dignidad o autoridad.",
       "wordplay": "\"La vaca\" es RES. \"Mascota en Inglaterra\" es PET (traducción al inglés). La O queda tal cual. RES + PET + O = RESPETO, veneración.",
+      "tag": null
+    },
+    {
+      "date": "2027-01-07",
+      "clue": "¿¡Cincuenta!? ¿¡Cincuenta uvas!? ¡Interminable! ¡Tiene un imperio por precipitación!",
+      "solution": "LLUVIA",
+      "author": "Franpa",
+      "definitionText": "precipitación",
+      "indicatorText": "Interminable|Tiene|un",
+      "fillerText": "Cincuenta|uvas|imperio",
+      "hints": {
+        "definition": "La definición es \"precipitación\".",
+        "indicator": "Los indicadores son \"Interminable\", \"Tiene\" y \"un\". Uno es de Sustracción, uno de Contenedor, y el otro de Selector.",
+        "filler": "El relleno es \"Cincuenta\", \"cincuenta\", \"uvas\" e \"imperio\". Habrá que buscar sustitutos para dos de ellos y aplicar el/los indicador/es."
+      },
+      "definition": "Precipitación de gotas líquidas de agua que caen desde las nubes hasta la superficie terrestre.",
+      "wordplay": "\"Cincuenta\" es L en romanos, y como está dos veces, queda LL. \"uvas!? ¡Interminable!\" es UVA. \"un imperio\" indica tomar la primera letra de \"imperio\", la I. Como UVA tiene (contiene) I, queda UVIA. LL + UVIA = LLUVIA, precipitación.",
+      "tag": null
+    },
+    {
+      "date": "2027-01-08",
+      "clue": "¡Ha vuelto el oro! Alberga una razonable reserva.",
+      "solution": "AHORRO",
+      "author": "Franpa",
+      "definitionText": "reserva",
+      "indicatorText": "vuelto|Alberga|una",
+      "fillerText": "Ha|oro|razonable",
+      "hints": {
+        "definition": "La definición es \"reserva\".",
+        "indicator": "Los indicadores son \"vuelto\", \"Alberga\" y \"una\". Uno es de Reverso, otro de Contenedor y otro de Selector.",
+        "filler": "El relleno es \"Ha\", \"oro\" y \"razonable\". A estas palabras habrá que aplicar el/los indicador/es."
+      },
+      "definition": "Parte de los ingresos o recursos actuales que no se gasta y se guarda como reserva.",
+      "wordplay": "\"Ha vuelto\" es AH. ORO queda tal cual, y \"Alberga una razonable\" indica que ORO contiene \"una razonable\" una letra de la palabra \"Razonable\", la R. Queda ORRO. AH + ORRO = AHORRO, reserva.",
       "tag": null
     }
   ]
