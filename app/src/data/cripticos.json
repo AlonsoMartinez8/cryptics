@@ -1,7 +1,7 @@
 {
   "source": "https://cripticodiario.com",
-  "generatedAt": "2026-12-23T03:14:11.669Z",
-  "count": 86,
+  "generatedAt": "2026-12-24T03:07:48.266Z",
+  "count": 87,
   "puzzles": [
     {
       "date": "2026-10-15",
@@ -1297,19 +1297,19 @@
     },
     {
       "date": "2026-12-30",
-      "clue": "Es excesivo, sin una razón da amor. ¡Sí, de locos!",
-      "solution": "DEMASIADO",
-      "author": "Franpa",
-      "definitionText": "Es excesivo",
-      "indicatorText": "sin|una|locos",
-      "fillerText": "razón|da amor. ¡Sí, de",
+      "clue": "Rotan desorbitadas las fechas, escépticas de la luz de otro siglo.",
+      "solution": "ANTORCHAS",
+      "author": "AleX",
+      "definitionText": "la luz de otro siglo",
+      "indicatorText": "desorbitadas|escépticas",
+      "fillerText": "Rotan|fechas",
       "hints": {
-        "definition": "La definición es \"Es excesivo\".",
-        "indicator": "Los indicadores son \"sin\", \"una\" y \"locos\". Uno es de Sustracción, uno de Selector y el otro de Anagrama.",
-        "filler": "El relleno es \"razón\" y \"da amor. ¡Sí, de\". A estas palabras tendremos que aplicar el/los indicador/es."
+        "definition": "La definición es \"la luz de otro siglo\".",
+        "indicator": "Los indicadores son \"desorbitadas\" y \"escépticas\". Uno es de Anagrama y el otro de Sustracción.",
+        "filler": "El relleno es \"Rotan\" y \"fechas\". A estas palabras habrá que aplicar el/los indicador/es."
       },
-      "definition": "En exceso o por encima de lo que se considera necesario.",
-      "wordplay": "\"una razón\" indica tomar una letra de \"Razón\", la R. \"Sin una razón\" indica entonces quitar la R del otro relleno, que es \"da amor. ¡Sí, de\". DAAMORSIDE - R = DAAMOSIDE. \"Locos\" indica Anagrama, quedando DEMASIADO, que es excesivo.",
+      "definition": "Lo que se usaba para iluminar en siglos pasados.",
+      "wordplay": "\"Rotan desorbitadas\" indica Anagrama de ROTAN, quedando ANTOR. \"fechas, escépticas\" indica quitar la FE de FECHAS, quedando CHAS. ANTOR + CHAS = ANTORCHAS, la luz de otro siglo.",
       "tag": null
     },
     {
@@ -1463,6 +1463,23 @@
       },
       "definition": "Parte de los ingresos o recursos actuales que no se gasta y se guarda como reserva.",
       "wordplay": "\"Ha vuelto\" es AH. ORO queda tal cual, y \"Alberga una razonable\" indica que ORO contiene \"una razonable\" una letra de la palabra \"Razonable\", la R. Queda ORRO. AH + ORRO = AHORRO, reserva.",
+      "tag": null
+    },
+    {
+      "date": "2027-01-09",
+      "clue": "Es excesivo, sin una razón da amor. ¡Sí, de locos!",
+      "solution": "DEMASIADO",
+      "author": "Franpa",
+      "definitionText": "Es excesivo",
+      "indicatorText": "sin|una|locos",
+      "fillerText": "razón|da amor. ¡Sí, de",
+      "hints": {
+        "definition": "La definición es \"Es excesivo\".",
+        "indicator": "Los indicadores son \"sin\", \"una\" y \"locos\". Uno es de Sustracción, uno de Selector y el otro de Anagrama.",
+        "filler": "El relleno es \"razón\" y \"da amor. ¡Sí, de\". A estas palabras tendremos que aplicar el/los indicador/es."
+      },
+      "definition": "En exceso o por encima de lo que se considera necesario.",
+      "wordplay": "\"una razón\" indica tomar una letra de \"Razón\", la R. \"Sin una razón\" indica entonces quitar la R del otro relleno, que es \"da amor. ¡Sí, de\". DAAMORSIDE - R = DAAMOSIDE. \"Locos\" indica Anagrama, quedando DEMASIADO, que es excesivo.",
       "tag": null
     }
   ]
