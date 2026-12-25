@@ -1,7 +1,7 @@
 {
   "source": "https://cripticodiario.com",
-  "generatedAt": "2026-12-24T03:07:48.266Z",
-  "count": 87,
+  "generatedAt": "2026-12-25T02:58:14.299Z",
+  "count": 88,
   "puzzles": [
     {
       "date": "2026-10-15",
@@ -1480,6 +1480,23 @@
       },
       "definition": "En exceso o por encima de lo que se considera necesario.",
       "wordplay": "\"una razón\" indica tomar una letra de \"Razón\", la R. \"Sin una razón\" indica entonces quitar la R del otro relleno, que es \"da amor. ¡Sí, de\". DAAMORSIDE - R = DAAMOSIDE. \"Locos\" indica Anagrama, quedando DEMASIADO, que es excesivo.",
+      "tag": null
+    },
+    {
+      "date": "2027-01-10",
+      "clue": "¿Están transmitiendo o viven alterados?",
+      "solution": "EN VIVO",
+      "author": "Franpa",
+      "definitionText": "Están transmitiendo",
+      "indicatorText": "alterados",
+      "fillerText": "o viven",
+      "hints": {
+        "definition": "La definición es \"Están transmitiendo\".",
+        "indicator": "El indicador es \"alterados\", es de Anagrama.",
+        "filler": "El relleno es \"o viven\". A estas palabras habrá que aplicar el/los indicador/es."
+      },
+      "definition": "Que algo ocurre o se transmite en el mismo momento en que sucede.",
+      "wordplay": "\"o viven alterados\" indica Anagramar OVIVEN. Queda EN VIVO, que están transmitiendo.",
       "tag": null
     }
   ]
